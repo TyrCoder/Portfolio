@@ -35,9 +35,7 @@ export function PlotToggle() {
     document.documentElement.setAttribute("data-plot", next);
     try {
       window.localStorage.setItem("plot", next);
-    } catch {
-      /* storage unavailable */
-    }
+    } catch {}
   };
 
   return (

@@ -207,9 +207,12 @@ export const revisions: Revision[] = [
 ];
 
 export const credentials: Credential[] = [
-  { title: "Your Certification", issuer: "Issuing Body", date: "2025", ref: "CERT-0000" },
-  { title: "Your Seminar or Training", issuer: "Organiser", date: "2024" },
-  { title: "Your Competition Placement", issuer: "Organiser", date: "2024" },
+  { title: "AWS Cloud Quest: Cloud Practitioner", issuer: "AWS Training & Certification", date: "Mar 2026" },
+  { title: "AWS Cloud Quest: Generative AI Practitioner", issuer: "AWS Training & Certification", date: "Mar 2026" },
+  { title: "Fundamentals of Machine Learning and Artificial Intelligence", issuer: "AWS Training & Certification", date: "Mar 2026" },
+  { title: "AWS Cloud Practitioner Essentials", issuer: "AWS Training & Certification", date: "Mar 2026" },
+  { title: "Understanding AI and Cybersecurity in the Digital Era", issuer: "Ethel Programming Computer Programming Services", date: "May 2026" },
+  { title: "Introduction to Cloud and Edge (Smart Systems and IoT webinar-workshop)", issuer: "Akuni Projects", date: "Jan 2026" },
 ];
 
 export const contactChannels: ContactChannel[] = [
