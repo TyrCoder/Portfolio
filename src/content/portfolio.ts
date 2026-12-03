@@ -86,10 +86,7 @@ export const projects: Project[] = [
       { label: "Offline", value: "installable PWA" },
       { label: "Shipped with", value: "manual + ERD" },
     ],
-    links: [
-      { label: "Repository", href: "https://github.com/TyrCoder/liliw-frontend" },
-      { label: "Live", href: "https://visitliliw.vercel.app" },
-    ],
+    links: [{ label: "Live", href: "https://visitliliw.vercel.app" }],
   },
   {
     id: "gym-manager",
@@ -127,7 +124,7 @@ export const projects: Project[] = [
       { label: "Audio captured", value: "none" },
       { label: "Output", value: ".lrc" },
     ],
-    links: [{ label: "Repository", href: "https://github.com/TyrCoder/Lyrics-Notes" }],
+    links: [],
   },
   {
     id: "varon-ecommerce",
@@ -146,7 +143,7 @@ export const projects: Project[] = [
       { label: "Contributors", value: "3" },
       { label: "Verification", value: "email OTP" },
     ],
-    links: [{ label: "Repository", href: "https://github.com/TyrCoder/Var-n" }],
+    links: [],
   },
 ];
 
